@@ -1,6 +1,6 @@
-# Pain Relief Therapy
+# Robotic Therapy
 
-An Astro + Tailwind CSS one-page landing site for PainReliefTherapy.com, helping people research pain and Robotic Precision Therapy in Troy, Michigan and the surrounding Detroit area.
+An Astro + Tailwind CSS one-page landing site for robotic-therapy.com, helping people research pain and Robotic Precision Therapy in Troy, Michigan and the surrounding Detroit area.
 
 ## Project goals
 
@@ -15,4 +15,4 @@ Astro, Tailwind CSS, and a static Cloudflare Pages deployment connected to this 
 
 ## Status
 
-The landing page is ready for the PainReliefTherapy.com domain. Canonical URL and production analytics remain intentionally unset until deployment configuration is provided.
+The landing page is branded for robotic-therapy.com, with visitors referred to RPT Clinic for care inquiries. The canonical URL is set to https://robotic-therapy.com/; production analytics remain unset until deployment configuration is provided.
